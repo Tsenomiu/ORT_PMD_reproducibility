@@ -4,7 +4,8 @@
 
 Study reads are deposited in the European Nucleotide Archive under accession
 **PRJEB112497**. ENA is the authoritative source for filenames, checksums, metadata,
-and access status. The accession and associated runs are publicly accessible.
+and access status. Access is temporarily restricted, with release planned for publication.
+The 32 adapter-trimmed FASTQ files cover eight focal libraries and exclude controls.
 
 | Library | ENA sample | BioSample | Library type |
 |---|---|---|---|

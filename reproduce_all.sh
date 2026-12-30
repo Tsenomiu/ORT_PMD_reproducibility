@@ -11,6 +11,11 @@ mkdir -p "$BUILD_DIR/tables" "$BUILD_DIR/figures"
 printf '%s\n' '== Repository checks =='
 bash "$ROOT/check_repository.sh"
 
+printf '%s\n' '== Revised analyses: offline checks =='
+"$PYTHON" -B "$ROOT/revision/verify.py"
+
+printf '%s\n' '== Original workflow for historical comparison only; see revision/ for revised results =='
+
 printf '%s\n' '== Concordance column-identity unit test =='
 "$PYTHON" "$ROOT/workflows/06_concordance/test_summarize_concordance.py"
 printf '%s\n' 'PASS  concordance dosage/best-guess column identity'

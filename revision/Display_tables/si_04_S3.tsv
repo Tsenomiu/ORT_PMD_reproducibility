@@ -1,0 +1,5 @@
+Individual	Contrast	Retention difference (percentage points)	Observed ΔALT difference (percentage points)	Bias-corrected ΔALT difference (percentage points)	Jackknife SE	95% CI for ΔALT difference (percentage points)
+ORT15	3′-only-5 − Trim-5	+8.7471	+0.1244	+0.1243	0.0288	+0.0643 to +0.1843
+ORT15	3′-only-10 − Trim-5	+2.2360	−0.0683	−0.0692	0.0487	−0.1706 to +0.0322
+ORT16	3′-only-5 − Trim-5	+8.5722	+0.0888	+0.0885	0.0146	+0.0582 to +0.1189
+ORT16	3′-only-10 − Trim-5	+2.4892	−0.0622	−0.0634	0.0238	−0.1128 to −0.0140

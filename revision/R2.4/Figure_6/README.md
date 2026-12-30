@@ -1,0 +1,10 @@
+# Figure 6: ORT15 and ORT16 kinship
+
+Run `python3 plot_Figure_6.py` to create Figure_6.pdf (vector) and Figure_6.png (600 dpi) in the parent directory. Use `--output-dir DIRECTORY` for a separate destination. Requires Python 3.9+, ReportLab and Poppler's pdftocairo. Supply `--font-dir DIRECTORY` if DejaVuSans.ttf and DejaVuSans-Bold.ttf cannot be found in the standard font locations or Matplotlib. Tested with Python 3.12 and ReportLab 4.4.10.
+
+- Panel a: hrc_native.tsv is the native-panel subset of the verified R2_4_TKGWV2_states.tsv. Each point is the full-data halved relatedness coefficient (HRC) on the original eligible SNPs for that treatment. Vertical bars show the reported approximate 95% intervals from the 22-autosome jackknife (HRC ± t with 21 degrees of freedom times the jackknife SE). The dashed horizontal line marks the lower first-degree cutoff (0.1875). The four groups each show the same four treatments, identified by the shared legend. Groups 15nu_16fu and 16nu_15fu denote the two directions of mixed library types. Below each group, the upper label is the ORT15 library and the lower label is the ORT16 library. The 16 estimates describe one pair of individuals. Section 3.5 and Supplementary Table S6 report the shared-panel comparisons and READv2 results separately.
+- Panel b: Both libraries are uncorrected, imputed full-UDG libraries. king_ibs0.tsv contains the genomewide row of data/summary/kinship/king_ibs0_summary.tsv. The red point and expected relationship coordinates are taken from the original KING-robust analysis. IBS0 is the fraction of sites at which genotypes are opposite homozygotes. The observed rate is shown to five decimal places. The second-degree expectation uses twice the full-sibling expected IBS0 rate.
+
+Use `python3 plot_Figure_6.py --output build/figure_06_kinship.pdf` for a PDF alone. See [the figure legend](Figure_6_legend.txt). Keep both input TSVs beside the script.
+
+The script plots aggregate results and verifies consistency of interval centring, the critical value and observed IBS0. It does not rerun kinship inference.

@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.0
+
+- Add the revised scripts, figure sources, summary tables and offline checks in `revision/`.
+- Correct alternate-allele counting, ΔALT, SNP retention and the secondary READv2 analyses.
+- Add shared-SNP comparisons, matched-depth 3′-only-10 versus Trim-5 results
+  (Table S12B), uncertainty estimates, IBD interval overlap and control summaries.
+- Include the updated Figure 6 legend and source data; keep READv2 separate in Table S6.
+- Clarify access to the focal ENA deposit and retain the original workflow for comparison.
+
 ## v1.2.2
 
 - Remove server-specific identifiers from the privacy checker, scan the checker

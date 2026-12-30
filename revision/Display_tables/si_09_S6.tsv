@@ -1,0 +1,11 @@
+Panel	Exclusions	Pairs	Median P₀	Norm. P₀	Kinship	Effective SNPs	Outside	Fraction	Subtype
+All sites	None	230	0.249007	0.768533	0.231467	41,173	7/153	0.0458	Parent–offspring
+All sites	Focal	229	0.249015	0.768507	0.231493	41,175	7/153	0.0458	Parent–offspring
+All sites	Supported	226	0.249047	0.768410	0.231590	41,180	7/153	0.0458	Parent–offspring
+All sites	All close	222	0.249136	0.768133	0.231867	41,195	6/153	0.0392	Parent–offspring
+All sites	Broad	219	0.249186	0.767979	0.232021	41,203	6/153	0.0392	Parent–offspring
+Transversions	None	230	0.249288	0.767365	0.232635	8,116	49/152	0.3224	Ineligible
+Transversions	Focal	229	0.249301	0.767326	0.232674	8,116	49/152	0.3224	Ineligible
+Transversions	Supported	228	0.249312	0.767294	0.232706	8,117	49/152	0.3224	Ineligible
+Transversions	All close	207	0.249799	0.765797	0.234203	8,133	49/152	0.3224	Ineligible
+Transversions	Broad	204	0.249917	0.765435	0.234565	8,137	48/152	0.3158	Ineligible

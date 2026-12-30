@@ -1,0 +1,205 @@
+{
+  "original_manifest_sha256": "46c8913991f076cf27ab35283e986348a721a889a07d938994dc1576ea626c84",
+  "map_output": "${ROOT}/ancIBD/resources/v62.0_1240k_public.autosomes.Morgan.snp",
+  "map_output_sha256": "6ef5633fd6987f28c3e1e12291c55255e543bdc8d5e4d82fb23551132282e67c",
+  "chromosomes": {
+    "1": {
+      "exact_join_markers": 89082,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch1.tsv",
+      "af_sha256": "5d23cdf195881e4de45daa36258d4a5556a9bfca41ad1ad061403787d281a320",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch1.tsv",
+      "map_positions_sha256": "88d6ef63abb8101d3268f1fe39880d067dd0bf43528357dde83dd892a3da0ad4",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch1.tsv",
+      "marker_sha256": "fda12353046e404d9b88836adc6f1287d1fafe8120f24615321f1a2ee603677e"
+    },
+    "2": {
+      "exact_join_markers": 94173,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch2.tsv",
+      "af_sha256": "d66d07fb6b02cf785eb40975866192161ad73059d27ce46be7b9508e21716c1e",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch2.tsv",
+      "map_positions_sha256": "f229ed5380aa247135c591b8315f78e8902be02041f51e27188f6076e807b508",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch2.tsv",
+      "marker_sha256": "5263ff1ff96f50ed264c74dd1b9402ac690413e03f3f656918f38043135cf31a"
+    },
+    "3": {
+      "exact_join_markers": 77601,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch3.tsv",
+      "af_sha256": "890f442f663baf5679cdd76e792a4a1d35976e290bc88436a28eb5b26be18117",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch3.tsv",
+      "map_positions_sha256": "1c48ce2ca897c759d5954adbc54af1bb306a5f2cea5062ffdb42d11217a16389",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch3.tsv",
+      "marker_sha256": "5b6b73808bdc66ab74ade3de9e7a742cbcca49e345c8be4a1cc9ed58f815b4f8"
+    },
+    "4": {
+      "exact_join_markers": 68720,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch4.tsv",
+      "af_sha256": "09f282cbd34b585ccf7cbad63e8af9efd95807a08d9fb0818bd62f6aa8128d23",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch4.tsv",
+      "map_positions_sha256": "2f2427fee4690dda094c8c1fc9710e0fc130a7a3c850facd25eb1d3477e13225",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch4.tsv",
+      "marker_sha256": "6ba591fbbf98e13b82f2156f3f67a706f6a1bdbd68c1becc86d2af283dbc2378"
+    },
+    "5": {
+      "exact_join_markers": 69354,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch5.tsv",
+      "af_sha256": "a4b1c0bf838390e9dda2c1a83d18e819659360e1073608932d589462b7922993",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch5.tsv",
+      "map_positions_sha256": "a6f127869843655533663e40af07e485fbbc9dd05ba1bdf6d085b5f5bfadae65",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch5.tsv",
+      "marker_sha256": "6e3ed742f39918ad3f1174a9bb93a76309de82ebf4660b48ef6202cfc75aca8b"
+    },
+    "6": {
+      "exact_join_markers": 75816,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch6.tsv",
+      "af_sha256": "26422635cb309202c1c24de32c74d3c42d2ad6ca4b31a7b465953ef4f8a12b6d",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch6.tsv",
+      "map_positions_sha256": "19349dbc36217b5e8daa3b209b263aad954fe6401bd94d43dd58a2922af1a035",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch6.tsv",
+      "marker_sha256": "91f52a59c43ff5bd26cf1a4cb77780ca7ea171bfb95d6eb69fe40b709f408ca5"
+    },
+    "7": {
+      "exact_join_markers": 59836,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch7.tsv",
+      "af_sha256": "973fa33f409bd542013c40caa75eaefbd5f7bcb78006eae231ccc9a61c687710",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch7.tsv",
+      "map_positions_sha256": "01f9fd9b37b5bff91223f36da6ce4967d78bc65263edfc2f57871fc23b80dadb",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch7.tsv",
+      "marker_sha256": "6ccced21a59815ba00f3e91ae8a9b244ce947999f17ef74f7c86665317470aa9"
+    },
+    "8": {
+      "exact_join_markers": 61091,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch8.tsv",
+      "af_sha256": "58e7758caed540336b79032e8705aaf9f9b77fa688c7629fa9be5b77364c0f95",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch8.tsv",
+      "map_positions_sha256": "102b8810f1b4ff13a13cbca44c3cefa0942ec035657d0f530be81503162511ad",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch8.tsv",
+      "marker_sha256": "9eee5f44d5e7ae62d8ea276ca7885a2fa26582c3228d3f25676459f9d9a1d6d1"
+    },
+    "9": {
+      "exact_join_markers": 50629,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch9.tsv",
+      "af_sha256": "18c7239812304e1aeb3867973148af727b0e9a7151ccaf2c59822ff411c433eb",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch9.tsv",
+      "map_positions_sha256": "a76896f6f918810f4ecefbf8b53d32a07cd7030495cf45ea7daf3ac560be37c3",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch9.tsv",
+      "marker_sha256": "23643f8719e371dddc46f297d53b5111e429d2d64fca60e639612cbb11dff6f5"
+    },
+    "10": {
+      "exact_join_markers": 58763,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch10.tsv",
+      "af_sha256": "1d838096b4b296ff87d8d817bf422ac4b47fd5ff7f91ab23cc5290fd6f31cf1a",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch10.tsv",
+      "map_positions_sha256": "1ec4be63ac3eb181f0f837cf924a7d4b10b60e6142408c549f69bb4c5c04e3e2",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch10.tsv",
+      "marker_sha256": "253e30417894f0000fc8f351bd5d158d20bb755ed9404eff4dd8d6b9355a417d"
+    },
+    "11": {
+      "exact_join_markers": 54796,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch11.tsv",
+      "af_sha256": "5931158b9ae943ef77546efe36e3bb6bb17dfcbf7609766b71e2dfe2f2459fb5",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch11.tsv",
+      "map_positions_sha256": "080e4e88ff22e58e3d93b55fde986f76e56d90117e4dd415a31ccda4f2447fa8",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch11.tsv",
+      "marker_sha256": "a90608eb268e9ec17e02d5ee22267f34153ff32438cab5bdf169de1c946b5a94"
+    },
+    "12": {
+      "exact_join_markers": 53884,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch12.tsv",
+      "af_sha256": "e76c5ff4a3775b3b166e828b7b2f3949b1db254927ae36260311202d99c037ad",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch12.tsv",
+      "map_positions_sha256": "f42b3283024cfdca2aa46eda8c1c74c21c38d2c4f306fe714a3b6a80498ef99d",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch12.tsv",
+      "marker_sha256": "5da86ef0b98d6628107762fb7ab03bff10727545b4d672b172421ddc72d9f0e6"
+    },
+    "13": {
+      "exact_join_markers": 38994,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch13.tsv",
+      "af_sha256": "6a8470700e474d8d2040078f077112c2e938c20b2b96ab090aea54e72f5da9fa",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch13.tsv",
+      "map_positions_sha256": "74a09824d2366106d9997988d0f27d54bf98b5a0726208c2149680141390bdc5",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch13.tsv",
+      "marker_sha256": "4533fa91829fb68ac9a20273d30c8c2d7ee1d8f8b65cef17b5ea079be70ab7d8"
+    },
+    "14": {
+      "exact_join_markers": 36280,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch14.tsv",
+      "af_sha256": "a6f079ee9a75e727b686f2730d2d70b515c8ea27bf11473a84c11179aa0d582c",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch14.tsv",
+      "map_positions_sha256": "f2f7fd31f78cef32a30dc9a31f30f41f9e9d8dce008372d4fcf92ff6e31595d8",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch14.tsv",
+      "marker_sha256": "4ecc150ae866f0b88e1293873166c0e3415f297bdd6000d85dc8863aa280c06a"
+    },
+    "15": {
+      "exact_join_markers": 34407,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch15.tsv",
+      "af_sha256": "5ae0ae2f2f8c59c186c52930299934ba4149344b218f5d19f378a78f3db3c5cc",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch15.tsv",
+      "map_positions_sha256": "f4ba248fcea5cba19fa4ffd4e676155a202742ae9da304f99c9eafe16d608c74",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch15.tsv",
+      "marker_sha256": "04ac7eac91b04b15e2faa6733912e6d6d9561d32d45597e34d5bab37c928610e"
+    },
+    "16": {
+      "exact_join_markers": 34375,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch16.tsv",
+      "af_sha256": "007f7bb6b5efc7846bf84498c8daa2174ecf873c4b8c1d632a422b630889f80f",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch16.tsv",
+      "map_positions_sha256": "425756461918401907d25a534ec120c47adca14bc7a32f22ab6f811ecd555300",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch16.tsv",
+      "marker_sha256": "70a66eeb8b8c2be15b5a5fca91ab2db744f66b4e69878d9bf53fd11caf5cd329"
+    },
+    "17": {
+      "exact_join_markers": 29292,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch17.tsv",
+      "af_sha256": "e779c6c6fec2e63d09d0c94710738823820b66954dcb6532434ed05a4341825b",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch17.tsv",
+      "map_positions_sha256": "2b854ef40e62dcf287bfaa08c732c6827d556fed138e22409a13bd9548820559",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch17.tsv",
+      "marker_sha256": "2bc174d2244176d3fd9583dd744f2059e40840b315b9bfce21602de0838bc683"
+    },
+    "18": {
+      "exact_join_markers": 33902,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch18.tsv",
+      "af_sha256": "3e8ec4c5203886809c3be7ad6293002b478af8740c25c3d91d4f6b83f7f5c53f",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch18.tsv",
+      "map_positions_sha256": "5382a5dcb1119934c9ccf6d49f766366cddebf789b1d8add84708564f8af3bfc",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch18.tsv",
+      "marker_sha256": "80a504a83347166e0c1efae0fc1dec65451e0cf426331c87458339c11a840f40"
+    },
+    "19": {
+      "exact_join_markers": 18441,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch19.tsv",
+      "af_sha256": "cdc8355eedaee21e503e3b6215a29d4d2fa7dce8f1de012b2b208b9069e9ac9e",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch19.tsv",
+      "map_positions_sha256": "c9e994ebcb1f8c12b9939a368248c495831b53fa03cab75affd150e7be248c97",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch19.tsv",
+      "marker_sha256": "5ab20d8585c5593eec170b7563a340cc23b2459143c7e546912a0ec6641402e3"
+    },
+    "20": {
+      "exact_join_markers": 29053,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch20.tsv",
+      "af_sha256": "c2df6a0743573d2479f51ce363c47c649a00f1db0b340c23772515e9dad3c426",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch20.tsv",
+      "map_positions_sha256": "88aae1c64904f35aee7bd7dc08b468294d2e45ac8baee17b13e974b77ff2f76d",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch20.tsv",
+      "marker_sha256": "e6990a6935aa3a293ad2f20980925b0a4483d7de198528ad129fce00939c640d"
+    },
+    "21": {
+      "exact_join_markers": 16031,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch21.tsv",
+      "af_sha256": "280399b5effd50a05422c5cca04f69c24312000142d597190bed52160a6ee55d",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch21.tsv",
+      "map_positions_sha256": "c20f33e25fdf353c22f507708dd303a91ea962d224e7971c4c4c797ce779e1b0",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch21.tsv",
+      "marker_sha256": "b9d9bce0c16d2e985c422b21921a291da95f3e7a3ad290537e77adfb2b9d9da0"
+    },
+    "22": {
+      "exact_join_markers": 15793,
+      "af_path": "${ROOT}/ancIBD/resources/v62_1000G_AF_ch22.tsv",
+      "af_sha256": "97081149a767feed992842fb20c27f8d1572624fdfb209b8969f18a644a4d949",
+      "map_positions_path": "${ROOT}/ancIBD/resources/v62_map_ch22.tsv",
+      "map_positions_sha256": "8de8abc00aa7c3b4cf811af376c55445a3551bafde4bf66d227f4f222cbd99c7",
+      "marker_path": "${ROOT}/ancIBD/resources/v62_targets_ch22.tsv",
+      "marker_sha256": "fced0945117da8c9db0a5cd34a7186c8d0d16dbd6d62e1fb6d98447c178016e9"
+    }
+  }
+}

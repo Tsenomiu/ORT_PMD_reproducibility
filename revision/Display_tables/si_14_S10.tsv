@@ -1,0 +1,11 @@
+Individual	Library type	State or states	Source depth (×)
+ORT15	full-UDG	Uncorrected, Rescale-5 and bamRefine-5	0.863
+ORT15	full-UDG	Trim-5	0.694
+ORT15	non-UDG	Uncorrected, Rescale-5, Rescale-10, Rescale-12, bamRefine-5 and bamRefine-10	0.263
+ORT15	non-UDG	Trim-5	0.218
+ORT15	non-UDG	Trim-10	0.173
+ORT16	full-UDG	Uncorrected, Rescale-5 and bamRefine-5	1.411
+ORT16	full-UDG	Trim-5	1.144
+ORT16	non-UDG	Uncorrected, Rescale-5, Rescale-10, Rescale-12, bamRefine-5 and bamRefine-10	0.339
+ORT16	non-UDG	Trim-5	0.281
+ORT16	non-UDG	Trim-10	0.224

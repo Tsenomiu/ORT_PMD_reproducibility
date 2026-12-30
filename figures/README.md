@@ -1,5 +1,7 @@
 # Figure generation
 
+For the revised analyses, see [revision/](../revision/README.md). The original workflow below is retained for comparison.
+
 Run all data-figure generators supported by the included compact inputs from the
 repository root:
 

@@ -1,0 +1,11 @@
+Strategy (non-UDG side)	IBD1 >8 cM (cM)	IBD1 >12 cM (cM)	N >12	N >20
+ORT15 full-UDG (uncorrected) × ORT16 non-UDG
+Uncorrected	2922.1	2913.9	46	36
+Trim-5	2919.7	2887.1	38	35
+Rescale-5	3037.6	3027.9	44	37
+bamRefine-5	2773.5	2741.2	47	39
+ORT15 non-UDG × ORT16 full-UDG (uncorrected)
+Uncorrected	2857.3	2795.5	58	49
+Trim-5	2804.2	2739.3	63	50
+Rescale-5	2900.4	2880.5	47	41
+bamRefine-5	2771.7	2738.2	57	45

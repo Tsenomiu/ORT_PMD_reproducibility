@@ -1,0 +1,9 @@
+ORT15 × ORT16	Both libraries	Max. density	Total cM	Shared cM	Ref. only cM	Pair only cM	Recovery %	Jaccard %
+Full-UDG × non-UDG	Uncorrected	251.41	20.60	20.60	25.52	0.00	44.66	44.66
+Full-UDG × non-UDG	Trim-5	228.78	54.13	36.13	9.99	18.00	78.33	56.34
+Full-UDG × non-UDG	Rescale-5	213.28	0.00	0.00	46.12	0.00	0.00	0.00
+Full-UDG × non-UDG	bamRefine-5	219.91	0.00	0.00	46.12	0.00	0.00	0.00
+Non-UDG × full-UDG	Uncorrected	242.22	55.57	46.12	0.00	9.44	100.00	83.00
+Non-UDG × full-UDG	Trim-5	261.67	41.74	35.26	10.86	6.48	76.46	67.04
+Non-UDG × full-UDG	Rescale-5	254.11	49.28	46.12	0.00	3.16	100.00	93.59
+Non-UDG × full-UDG	bamRefine-5	257.23	42.79	36.05	10.08	6.74	78.15	68.19

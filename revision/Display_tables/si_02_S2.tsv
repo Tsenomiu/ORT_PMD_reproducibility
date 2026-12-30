@@ -1,0 +1,5 @@
+Individual	Genome	Input library	Method	Estimate	Uncertainty	Informative sites
+ORT15	Nuclear X†	Full-UDG	ANGSD Method 1, MoM§	0.22%	SE 0.08%	6757
+ORT15	Nuclear X†	Full-UDG	ANGSD Method 1, ML§	0.39%	SE 0.12%	6757
+ORT15	mtDNA	Non-UDG	Standalone mtCont‡	1%	0–2%	—
+ORT16	mtDNA	Non-UDG	Standalone mtCont‡	1%	0–2%	—

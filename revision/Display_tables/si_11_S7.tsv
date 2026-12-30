@@ -1,0 +1,5 @@
+Minimum depth	ORT15 callable	ORT16 callable	Jointly callable	Jointly callable (%)	Concordant	Discordant	Shared SNPs
+1	14,693	14,733	14,206	85.74	14,206	0	36
+3	13,873	14,031	13,663	82.47	13,663	0	36
+5	13,469	13,630	13,334	80.48	13,334	0	36
+10	12,912	13,012	12,742	76.91	12,742	0	35

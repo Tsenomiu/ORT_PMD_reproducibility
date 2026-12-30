@@ -1,5 +1,7 @@
 # Analysis workflows
 
+For the revised analyses, see [revision/](../revision/README.md). The original workflow below is retained for comparison.
+
 The workflows are ordered by analysis stage. Each directory documents required
 software, inputs, outputs, and any available executable example.
 

@@ -1,0 +1,69 @@
+{
+  "anchors": [
+    [
+      "ORT15_fu_raw",
+      "ORT16_fu_raw",
+      43,
+      3042.26320366,
+      3042.26320759
+    ],
+    [
+      "ORT15_fu_raw",
+      "ORT16_nu_raw",
+      46,
+      2913.918318619999,
+      2727.670828010001
+    ],
+    [
+      "ORT15_fu_raw",
+      "ORT16_nu_trim5",
+      38,
+      2887.124783309999,
+      2677.82320196
+    ],
+    [
+      "ORT15_nu_raw",
+      "ORT16_fu_raw",
+      58,
+      2795.49052707,
+      2525.09440713
+    ],
+    [
+      "ORT15_nu_raw",
+      "ORT16_nu_raw",
+      51,
+      2915.228180230001,
+      2636.35007539
+    ],
+    [
+      "ORT15_nu_trim5",
+      "ORT16_fu_raw",
+      63,
+      2739.311913810001,
+      2471.08731631
+    ],
+    [
+      "ORT15_nu_trim5",
+      "ORT16_nu_trim5",
+      54,
+      2828.200423069999,
+      2576.38132946
+    ]
+  ],
+  "sha256": {
+    "${ROOT}/GLIMPSE/imp_out/ORT15_fu.1.imputed.allchr.vcf.gz": "31a5118f1eee7e0c516694b58ccd9a21171a55b0d44fdfa3b2880ef299141b38",
+    "${ROOT}/GLIMPSE/imp_out/ORT15_fu.1.imputed.allchr.vcf.gz.tbi": "14b27df400f152f84fd61dc933bfda132681482added32d0f21bc48081777c7d",
+    "${ROOT}/imputation/ORT15_nu.1.trim3p5.imputed.allchr.vcf.gz": "4930f1f2afd664aae077a3050c632b079c78dc41e156e9326828698b421e1013",
+    "${ROOT}/imputation/ORT15_nu.1.trim3p5.imputed.allchr.vcf.gz.tbi": "b68b73dc1ad7eb7dac33a8ffb860287c3bba61eed17fd52ec8e31f50053410eb",
+    "${ROOT}/imputation/ORT15_nu.1.trim3p10.imputed.allchr.vcf.gz": "ea7fd97b15c3638aefa5660a9ee03ddb466eb2d28bcac701641e863f60d86863",
+    "${ROOT}/imputation/ORT15_nu.1.trim3p10.imputed.allchr.vcf.gz.tbi": "818b81f6380e8907536c7bf12327af07f944057aff9b085863a8559caf856369",
+    "${ROOT}/GLIMPSE/imp_out/ORT16_fu.1.imputed.allchr.vcf.gz": "cda90a0e10a60d4f801b07eefd4c1ce305d3278eaf61ed6b774b49da2650818c",
+    "${ROOT}/GLIMPSE/imp_out/ORT16_fu.1.imputed.allchr.vcf.gz.tbi": "0c69d37c857d85eb2781562ab8fcb71739d9f7c27397bf0f53859e9d8cf6e573",
+    "${ROOT}/imputation/ORT16_nu.1.trim3p5.imputed.allchr.vcf.gz": "b5c27832df590bfab9309c35d2ab2f704e0b0090f55c9f46d65275d23747e68d",
+    "${ROOT}/imputation/ORT16_nu.1.trim3p5.imputed.allchr.vcf.gz.tbi": "873006316137ce737b28f3326d907dbabb20faf6bf9843c03b0cb190096ef1dc",
+    "${ROOT}/imputation/ORT16_nu.1.trim3p10.imputed.allchr.vcf.gz": "fb4995a8a81a623db341431130cf0fe92e631ecd14df1c2029379f8f010575e9",
+    "${ROOT}/imputation/ORT16_nu.1.trim3p10.imputed.allchr.vcf.gz.tbi": "423625d527980cf9cd2ce6c880786b01a925b0de13e409171590ce102dd4b373"
+  },
+  "resource_sha256": "46c8913991f076cf27ab35283e986348a721a889a07d938994dc1576ea626c84",
+  "original_manifest_sha256": "86b48768ee8442e3a8608802a2f1d5e0aac3918e8a5f064971fe619ba8a7ee32"
+}

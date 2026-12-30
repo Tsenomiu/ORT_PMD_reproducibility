@@ -1,5 +1,7 @@
 # Additional methods
 
+For the revised analyses, see [revision/](../revision/README.md). The original workflow below is retained for comparison.
+
 This document provides computational details that complement the associated
 article. Executable commands and input schemas are organised by analysis stage in
 [`../workflows/`](../workflows/).

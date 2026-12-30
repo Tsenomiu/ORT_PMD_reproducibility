@@ -1,0 +1,156 @@
+{
+  "chromosomes": [
+    {
+      "chromosome": 1,
+      "expected_markers": 89082,
+      "qc_status": "PASS",
+      "segment_rows": 203
+    },
+    {
+      "chromosome": 2,
+      "expected_markers": 94173,
+      "qc_status": "PASS",
+      "segment_rows": 263
+    },
+    {
+      "chromosome": 3,
+      "expected_markers": 77601,
+      "qc_status": "PASS",
+      "segment_rows": 205
+    },
+    {
+      "chromosome": 4,
+      "expected_markers": 68720,
+      "qc_status": "PASS",
+      "segment_rows": 185
+    },
+    {
+      "chromosome": 5,
+      "expected_markers": 69354,
+      "qc_status": "PASS",
+      "segment_rows": 164
+    },
+    {
+      "chromosome": 6,
+      "expected_markers": 75816,
+      "qc_status": "PASS",
+      "segment_rows": 236
+    },
+    {
+      "chromosome": 7,
+      "expected_markers": 59836,
+      "qc_status": "PASS",
+      "segment_rows": 132
+    },
+    {
+      "chromosome": 8,
+      "expected_markers": 61091,
+      "qc_status": "PASS",
+      "segment_rows": 127
+    },
+    {
+      "chromosome": 9,
+      "expected_markers": 50629,
+      "qc_status": "PASS",
+      "segment_rows": 169
+    },
+    {
+      "chromosome": 10,
+      "expected_markers": 58763,
+      "qc_status": "PASS",
+      "segment_rows": 194
+    },
+    {
+      "chromosome": 11,
+      "expected_markers": 54796,
+      "qc_status": "PASS",
+      "segment_rows": 167
+    },
+    {
+      "chromosome": 12,
+      "expected_markers": 53884,
+      "qc_status": "PASS",
+      "segment_rows": 191
+    },
+    {
+      "chromosome": 13,
+      "expected_markers": 38994,
+      "qc_status": "PASS",
+      "segment_rows": 166
+    },
+    {
+      "chromosome": 14,
+      "expected_markers": 36280,
+      "qc_status": "PASS",
+      "segment_rows": 147
+    },
+    {
+      "chromosome": 15,
+      "expected_markers": 34407,
+      "qc_status": "PASS",
+      "segment_rows": 178
+    },
+    {
+      "chromosome": 16,
+      "expected_markers": 34375,
+      "qc_status": "PASS",
+      "segment_rows": 125
+    },
+    {
+      "chromosome": 17,
+      "expected_markers": 29292,
+      "qc_status": "PASS",
+      "segment_rows": 120
+    },
+    {
+      "chromosome": 18,
+      "expected_markers": 33902,
+      "qc_status": "PASS",
+      "segment_rows": 103
+    },
+    {
+      "chromosome": 19,
+      "expected_markers": 18441,
+      "qc_status": "PASS",
+      "segment_rows": 89
+    },
+    {
+      "chromosome": 20,
+      "expected_markers": 29053,
+      "qc_status": "PASS",
+      "segment_rows": 89
+    },
+    {
+      "chromosome": 21,
+      "expected_markers": 16031,
+      "qc_status": "PASS",
+      "segment_rows": 109
+    },
+    {
+      "chromosome": 22,
+      "expected_markers": 15793,
+      "qc_status": "PASS",
+      "segment_rows": 102
+    }
+  ],
+  "chromosomes_checked": 22,
+  "chromosomes_expected": 22,
+  "collector": {
+    "all_pairs_rows": 64,
+    "asymmetric_full_udg_raw_rows": 8,
+    "present": true,
+    "same_treatment_mixed_rows": 8
+  },
+  "common_vcf_site_catalog_sha256": "3c089e49573bf6cf0ba66a0bda09ed2044d24bd7ebcda2947f1813a3e0196cb4",
+  "errors": [],
+  "final_summaries": {
+    "density220_ibd_ind_pairs": 64,
+    "native_ch_all_rows": 3464,
+    "native_ibd_ind_pairs": 64
+  },
+  "marker_count_total": 1100313,
+  "native_pairs_seen": 64,
+  "native_segment_rows": 3464,
+  "resource_manifest_sha256": "46c8913991f076cf27ab35283e986348a721a889a07d938994dc1576ea626c84",
+  "status": "PASS"
+}

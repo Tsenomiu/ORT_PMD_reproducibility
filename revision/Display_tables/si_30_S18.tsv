@@ -1,0 +1,13 @@
+ORT15 × ORT16	Treatment	Control	Δn	Δ total cM	Δ shared cM	Δ recovery (pp)	Δ Jaccard (pp)
+Full-UDG × non-UDG	3′-only-5	Uncorrected	−4	+75.78	+36.73	+1.21	+0.11
+Full-UDG × non-UDG	3′-only-5	Trim-5	+4	+102.58	+86.58	+2.85	+2.25
+Full-UDG × non-UDG	3′-only-10	Uncorrected	+1	+22.36	−10.13	−0.33	−1.15
+Full-UDG × non-UDG	3′-only-10	Trim-5	+9	+49.15	+39.72	+1.31	+0.98
+Non-UDG × full-UDG	3′-only-5	Uncorrected	−2	−78.60	−26.47	−0.87	+0.41
+Non-UDG × full-UDG	3′-only-5	Trim-5	−7	−22.42	+27.54	+0.91	+1.99
+Non-UDG × full-UDG	3′-only-10	Uncorrected	−9	−39.37	−27.01	−0.89	−0.53
+Non-UDG × full-UDG	3′-only-10	Trim-5	−14	+16.81	+26.99	+0.89	+1.05
+Non-UDG × non-UDG	3′-only-5	Uncorrected	−7	−12.00	+4.86	+0.16	+0.55
+Non-UDG × non-UDG	3′-only-5	Trim-5	−10	+75.02	+64.83	+2.13	+1.72
+Non-UDG × non-UDG	3′-only-10	Uncorrected	+3	−79.09	−69.56	−2.29	−1.87
+Non-UDG × non-UDG	3′-only-10	Trim-5	0	+7.94	−9.59	−0.32	−0.70

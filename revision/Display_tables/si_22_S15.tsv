@@ -1,0 +1,5 @@
+Control library	Input read pairs	Full-length collapsed reads ≥30 bp	Human-mapping reads after duplicate removal	Of these, mapping quality ≥30
+First extract (non-UDG)	63,219	276	12	10
+Full-UDG A	9,903	6,234	17	1
+Full-UDG B	19,773	13,014	39	25
+Full-UDG C	30,929	8,611	34	21

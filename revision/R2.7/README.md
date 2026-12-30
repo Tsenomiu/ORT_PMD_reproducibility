@@ -1,0 +1,11 @@
+# R2.7 | Projection spread and coverage titration
+
+Run `python3 -B R2.7/verify.py` from the parent directory (Python 3.10+, standard library). To write a new contrast table instead of comparing with contrasts.tsv, append a new output filename. No imputation, projection or external reference panel is needed for these checks.
+
+- `query_coordinates.tsv`: 48 focal projections from Fig. 7, with representation IMP (imputed) or PHAP (pseudo-haploid). Within each individual and library, calculate the largest Euclidean distance between states in PC1–PC2. The median of four group maxima is 0.00047 for imputed and 0.00217 for pseudo-haploid calls. These are cross-checked against `pca_metrics_matched48.csv` (only the relevant PC1–2 rows).
+- `titration.tsv`: separate pseudo-haploid projection coordinates for Supplementary Figs. S3 and S4. IDs encode individual, library, treatment, coverage and replicate. fu = full-UDG; nu = non-UDG; raw = uncorrected; rescaled = default rescaling window. Each target depth uses the mean PC position from ten replicates; cfull denotes an original-depth projection. Do not substitute the original-depth point from Fig. 7.
+- `contrasts.tsv`: for each non-UDG state and target coverage, compare the Euclidean distance of its mean position and the distance of the uncorrected mean from the same person's original-depth full-UDG anchor. closer=1 when corrected distance is smaller. The 0.20× ORT15 Trim-10 condition is absent (source depth 0.173×). Totals: ORT15 43/48 and ORT16 44/49. Comparisons share anchors and uncorrected means; they are not independent replicates.
+
+Both coordinates and metrics are derived outputs. Population reference genotypes and imputation-panel haplotypes are not supplied. Tighter clustering under a shared imputation panel is not evidence of greater ancestry accuracy.
+
+Marker accounting for Fig. 7: 1,134,702 aligned sites − 713 with no data = 1,133,989. A further 20,641 were excluded in the filtering pass, leaving 1,113,348. The two stages are distinct. The median of 24 paired distances (0.003084592406944879) rounds directly to 0.00308. Supplement_checks contains the 24 pre-titration source depths, without local paths. Seeds 1–10 are for read subsampling; the pseudo-haploid random state was not preserved.

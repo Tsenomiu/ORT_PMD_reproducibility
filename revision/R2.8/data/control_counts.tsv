@@ -1,0 +1,5 @@
+control	sample	pairs	collapsed	pre_mapped	pre_q30	pre_human_q30	removed	removed_human_q30	post_total	post_mapped	post_human	post_canonical	post_unplaced	post_decoy	post_ebv	post_q30	post_human_q30	post_canonical_q30	post_unplaced_q30	post_decoy_q30	post_ebv_q30	archive_q30_len30	new_pre_vs_archive	new_post_vs_archive
+NC_1st_extract_PCR10	S176	63219	276	12	10	10	0	0	276	12	12	12	0	0	0	10	10	10	0	0	0	10	2	2
+NC_fu_a_PCR10	S184	9903	6234	17	1	1	0	0	6234	17	17	17	0	0	0	1	1	1	0	0	0	1	0	0
+NC_fu_b_PCR10	S40	19773	13014	41	26	26	1	1	13013	40	39	39	0	1	0	25	25	25	0	0	0	26	0	0
+NC_fu_c_PCR11	S68	30929	8611	37	21	21	1	0	8610	36	34	34	0	2	0	21	21	21	0	0	0	21	0	0

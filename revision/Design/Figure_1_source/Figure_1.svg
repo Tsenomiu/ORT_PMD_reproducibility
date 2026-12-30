@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190.5mm" height="114.3mm" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Matched full-UDG and non-UDG library workflow for ORT15 and ORT16</title>
+  <desc id="desc">Only the full-UDG extracts received dedicated USER treatment before library preparation. In both branches, USER opened the loop adaptor after ligation. Shared preprocessing preceded correction, genotype generation and evaluation. Mitochondrial haplogroup and genetic sex were assessed directly from deduplicated alignments.</desc>
+  <defs>
+    <style>
+      text {font-family:Arial,"Liberation Sans",sans-serif; text-anchor:middle; font-size:15.6px; fill:#282b2e}
+      .stage text {text-anchor:start; font-size:16.5px; font-weight:700; fill:#3e4345}
+      .header {font-size:16.5px; fill:#3e4345}
+      .head {font-weight:700; font-size:18px; fill:#1c2226}
+      .smallhead {font-weight:700; font-size:16.4px; fill:#34285e}
+      .body text {font-size:15.25px}
+      .full {fill:#e5f3e8;stroke:#427257;stroke-width:1.6}
+      .nu {fill:#fbe8e2;stroke:#a35332;stroke-width:1.6}
+      .process {fill:#f2f2f2;stroke:#77797c;stroke-width:1.4}
+      .method rect {fill:#eaf0f5;stroke:#4b6279;stroke-width:1.45}
+      .endpoint rect {fill:#f1edf8;stroke:#6b5998;stroke-width:1.45}
+      .line {fill:none;stroke:#68696c;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+      .arrow {marker-end:url(#tip)}
+    </style>
+    <marker id="tip" orient="auto" markerUnits="userSpaceOnUse" refX="8" refY="4" markerWidth="8" markerHeight="8" viewBox="0 0 8 8">
+      <path fill="#68696c" d="M0 0L8 4L0 8Z"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="720" fill="white"/>
+  <g id="stage-labels" class="stage">
+    <text x="13" y="99">Samples &amp;</text><text x="13" y="120">libraries</text>
+    <text x="13" y="239">Preprocessing</text>
+    <text x="13" y="340">PMD</text><text x="13" y="361">correction</text>
+    <text x="13" y="454">Genotype</text><text x="13" y="475">datasets</text>
+    <text x="13" y="627">Evaluation</text>
+  </g>
+  <g id="samples">
+    <text class="header" x="654" y="27">ORT15 (male) and ORT16 (female) · Oortsog Ovoo, Sukhbaatar, Mongolia · 13th–14th centuries CE</text>
+    <g id="full-UDG">
+      <rect class="full" x="140" y="43" width="500" height="129" rx="10"/>
+      <text class="head" x="390" y="68" style="fill:#245135">Full-UDG: three library reactions (a–c), merged</text>
+      <text x="390" y="91">Dedicated USER treatment before library preparation: 3 h at 37°C</text>
+      <text x="390" y="113">After ligation: USER opens the loop adaptor (15 min at 37°C)</text>
+      <text x="390" y="135">Qualimap coverage: ORT15 0.90×; ORT16 1.46×</text>
+      <text x="390" y="157">Matched comparator, not genotype truth</text>
+    </g>
+    <g id="non-UDG">
+      <rect class="nu" x="668" y="43" width="500" height="129" rx="10"/>
+      <text class="head" x="918" y="68" style="fill:#823b1b">Non-UDG: one library</text>
+      <text x="918" y="91">No dedicated USER treatment before library preparation</text>
+      <text x="918" y="113">After ligation: USER opens the loop adaptor (15 min at 37°C)</text>
+      <text x="918" y="135">Qualimap coverage: ORT15 0.27×; ORT16 0.35×</text>
+      <text x="918" y="157">Strong 3′ G→A damage (24–26%); low 5′ C→T</text>
+    </g>
+  </g>
+  <path class="line arrow" d="M390 172V196"/>
+  <path class="line arrow" d="M918 172V196"/>
+  <g id="preprocessing">
+    <rect class="process" x="140" y="197" width="1028" height="74" rx="10"/>
+    <text class="head" x="654" y="228">Adapter removal → alignment to hs37d5 → merge sequencing runs → remove duplicates</text>
+    <text x="654" y="252">Collapsed reads ≥30 bp · Qualimap coverage · contamination estimates</text>
+  </g>
+  <g id="preprocessing-to-correction" class="line">
+    <path d="M654 271V287H261M654 287H1047"/>
+    <path class="arrow" d="M261 287V303"/>
+    <path class="arrow" d="M523 287V303"/>
+    <path class="arrow" d="M785 287V303"/>
+    <path class="arrow" d="M1047 287V303"/>
+  </g>
+  <g id="correction-methods" class="method">
+    <g id="uncorrected">
+      <rect x="140" y="304" width="242" height="94" rx="10"/>
+      <text class="head" x="261" y="347">Uncorrected</text>
+      <text x="261" y="370">No computational correction</text>
+    </g>
+    <g id="trim">
+      <rect x="402" y="304" width="242" height="94" rx="10"/>
+      <text class="head" x="523" y="334">Trim</text>
+      <text x="523" y="357">Soft clip 5 or 10 bp per end</text>
+      <text x="523" y="378">3′-only states for sensitivity</text>
+    </g>
+    <g id="rescale">
+      <rect x="664" y="304" width="242" height="94" rx="10"/>
+      <text class="head" x="785" y="334">Rescale</text>
+      <text x="785" y="357">Rescale terminal base qualities</text>
+      <text x="785" y="378">5, 10 or 12 bp windows</text>
+    </g>
+    <g id="snp-mask">
+      <rect x="926" y="304" width="242" height="94" rx="10"/>
+      <text class="head" x="1047" y="334">SNP mask</text>
+      <text x="1047" y="357">Mask damage-prone SNPs</text>
+      <text x="1047" y="378">5 or 10 bp windows</text>
+    </g>
+  </g>
+  <g id="correction-to-genotyping" class="line">
+    <path d="M261 398V414H1047V398M523 398V414M785 398V414"/>
+    <path class="arrow" d="M654 414V429"/>
+  </g>
+  <g id="genotyping">
+    <rect class="process" x="148" y="430" width="1020" height="74" rx="10"/>
+    <text class="head" x="658" y="461">Imputed and phased genotypes · pseudo-haploid calls</text>
+    <text x="658" y="485">Each correction state was processed separately; reference builds are listed in Methods and Supplementary Table S9</text>
+  </g>
+  <g id="endpoint-routing" class="line">
+    <path class="arrow" d="M261 414H134V540H235V553"/>
+    <path d="M654 504V540M444.5 540H1073"/>
+    <path class="arrow" d="M444.5 540V553"/>
+    <path class="arrow" d="M635 540V553"/>
+    <path class="arrow" d="M1073 540V553"/>
+    <path d="M863.5 532V549" style="stroke:white;stroke-width:9"/>
+    <path class="arrow" d="M1168 234H1182V524H863.5V553" stroke-dasharray="5,6"/>
+  </g>
+  <g id="endpoints" class="endpoint">
+    <g id="damage-and-retention">
+      <rect x="140" y="554" width="190" height="151" rx="12"/>
+      <text x="235" y="607" class="smallhead">Damage &amp; retention</text>
+      <g class="body">
+        <text x="235" y="629">Corrected BAM pileups</text>
+        <text x="235" y="649">ΔALT and covered-site</text>
+        <text x="235" y="669">retention</text>
+      </g>
+    </g>
+    <g id="imputation">
+      <rect x="349.5" y="554" width="190" height="151" rx="12"/>
+      <text x="444.5" y="578" class="smallhead">Imputation</text>
+      <text x="444.5" y="598" class="smallhead">agreement</text>
+      <g class="body">
+        <text x="444.5" y="618">Imputed genotypes</text>
+        <text x="444.5" y="637">Dosage r², best-guess r²</text>
+        <text x="444.5" y="656">and NRD</text>
+        <text x="444.5" y="675">Non-UDG vs matched</text>
+        <text x="444.5" y="694">full-UDG</text>
+      </g>
+    </g>
+    <g id="kinship">
+      <rect x="559" y="554" width="190" height="151" rx="12"/>
+      <text x="654" y="588" class="smallhead">IBD &amp; kinship</text>
+      <g class="body">
+        <text x="654" y="609">Imputed: ancIBD</text>
+        <text x="654" y="628">Pseudo-haploid:</text>
+        <text x="654" y="647">TKGWV2 and READv2</text>
+        <text x="654" y="666">Uncorrected full-UDG:</text>
+        <text x="654" y="685">KING and IBS0</text>
+      </g>
+    </g>
+    <g id="mtdna-and-sex">
+      <rect x="768.5" y="554" width="190" height="151" rx="12"/>
+      <text x="863.5" y="597" class="smallhead">mtDNA &amp; sex</text>
+      <g class="body">
+        <text x="863.5" y="619">Deduplicated BAMs</text>
+        <text x="863.5" y="639">Haplogroup assignment</text>
+        <text x="863.5" y="659">X/autosome coverage</text>
+        <text x="863.5" y="679">ratio</text>
+      </g>
+    </g>
+    <g id="population-context">
+      <rect x="978" y="554" width="190" height="151" rx="12"/>
+      <text x="1073" y="588" class="smallhead">Population context</text>
+      <g class="body">
+        <text x="1073" y="609">Imputed and pseudo-</text>
+        <text x="1073" y="628">haploid data</text>
+        <text x="1073" y="647">PCA projection on</text>
+        <text x="1073" y="666">HGDP/SGDP</text>
+        <text x="1073" y="685">Coverage titration</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # Reproducibility limitations
 
+For the revised analyses, see [revision/](../revision/README.md). The original workflow below is retained for comparison.
+
 This repository distinguishes verification of the reported values from a
 complete reconstruction starting with raw sequencing reads.
 
@@ -21,7 +23,7 @@ pseudo-haploid genotype calls from BAM files.
 
 Raw FASTQ, BAM, large VCF, PLINK genotype matrices, reference genomes, and
 licensed reference panels are excluded from GitHub. Raw study reads are
-publicly available under ENA study accession PRJEB112497. ENA is the authoritative
+deposited under ENA accession PRJEB112497, with release planned for publication. ENA is the authoritative
 source for filenames, checksums, metadata, and current access status.
 
 Controlled archaeological coordinates and raw micro-CT volumes are also not

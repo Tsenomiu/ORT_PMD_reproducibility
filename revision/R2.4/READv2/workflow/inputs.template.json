@@ -1,0 +1,73 @@
+{
+  "paths": {
+    "pileup": "${ROOT}/cemetery.pileup.gz",
+    "snp": "${ROOT}/v62.0_1240k_public.snp",
+    "targets": "${ROOT}/1240k.all.chr.bed",
+    "caller": "${ROOT}/pileupCaller",
+    "plink": "${ROOT}/plink",
+    "read": "${ROOT}/READ2.py",
+    "python": "${ROOT}/python3"
+  },
+  "sha256": {
+    "${ROOT}/cemetery.pileup.gz": "4ef4bae637a4712ac5edca7187dac5d79c8229d37571533483dfc3ea2eb4aaf8",
+    "${ROOT}/v62.0_1240k_public.snp": "1189e253b82058822fddabc4966c1448dea70373a96c40106e720bedd93b55bf",
+    "${ROOT}/1240k.all.chr.bed": "242c9436f6ee034158b26ce84623783bd144f8fdbeef161d2a0da03dc5c3ed7d",
+    "${ROOT}/pileupCaller": "359da8ddbe800196a7a2768d9325b6a667f3ca57a27b1309fb1c9064241e5549",
+    "${ROOT}/plink": "ce8e066a714127521e36f394d090a42baf2722ad0438198a9f569bc3fe051019",
+    "${ROOT}/READ2.py": "63e8915a9887b756173547d0655611a796450cc5cef28c17f79daff4ad1e3134",
+    "${ROOT}/python3": "ad511eb718c0cc80868d52ad6e0571e6b0942e17a1c36887ec4fa5982fa30c96"
+  },
+  "pileup_joint": {
+    "1": 13548,
+    "2": 14261,
+    "3": 11655,
+    "4": 9978,
+    "5": 10635,
+    "6": 10164,
+    "7": 8897,
+    "8": 9141,
+    "9": 7560,
+    "10": 9135,
+    "11": 8124,
+    "12": 8204,
+    "13": 5700,
+    "14": 5542,
+    "15": 5331,
+    "16": 5381,
+    "17": 4651,
+    "18": 5223,
+    "19": 2933,
+    "20": 4451,
+    "21": 2413,
+    "22": 2562
+  },
+  "ids": [
+    "ANON01",
+    "ANON02",
+    "ANON03",
+    "ANON04",
+    "ANON05",
+    "ANON06",
+    "ANON07",
+    "ANON08",
+    "ANON09",
+    "ORT15",
+    "ORT16",
+    "ANON12",
+    "ANON13",
+    "ANON14",
+    "ANON15",
+    "ANON16",
+    "ANON17",
+    "ANON18",
+    "ANON19",
+    "ANON20",
+    "ANON21",
+    "ANON22"
+  ],
+  "seeds": {
+    "allsites": 241501,
+    "transversions": 241602
+  },
+  "original_manifest_sha256": "813d982103337318ff64c0fa7387341e0072b131a5454954b599184582f19d5f"
+}

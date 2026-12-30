@@ -1,0 +1,69 @@
+{
+  "reference": "${ROOT}/hs37d5.fa.gz",
+  "controls": [
+    {
+      "id": "NC_1st_extract_PCR10",
+      "lane_id": "S176",
+      "pairs": 63219,
+      "archived_q30_l30": 10,
+      "reads": [
+        "${ROOT}/NC_1st_extract_PCR10_S176_L001_R1_001.fastq.gz",
+        "${ROOT}/NC_1st_extract_PCR10_S176_L001_R2_001.fastq.gz"
+      ],
+      "archive": "${ROOT}/NC_1st_extract_PCR10.sorted.bam"
+    },
+    {
+      "id": "NC_fu_a_PCR10",
+      "lane_id": "S184",
+      "pairs": 9903,
+      "archived_q30_l30": 1,
+      "reads": [
+        "${ROOT}/NC_fu_a_PCR10_S184_L001_R1_001.fastq.gz",
+        "${ROOT}/NC_fu_a_PCR10_S184_L001_R2_001.fastq.gz"
+      ],
+      "archive": "${ROOT}/NC_fu_a_PCR10.sorted.bam"
+    },
+    {
+      "id": "NC_fu_b_PCR10",
+      "lane_id": "S40",
+      "pairs": 19773,
+      "archived_q30_l30": 26,
+      "reads": [
+        "${ROOT}/NC_fu_b_PCR10_S40_L001_R1_001.fastq.gz",
+        "${ROOT}/NC_fu_b_PCR10_S40_L001_R2_001.fastq.gz"
+      ],
+      "archive": "${ROOT}/NC_fu_b_PCR10.sorted.bam"
+    },
+    {
+      "id": "NC_fu_c_PCR11",
+      "lane_id": "S68",
+      "pairs": 30929,
+      "archived_q30_l30": 21,
+      "reads": [
+        "${ROOT}/NC_fu_c_PCR11_S68_L001_R1_001.fastq.gz",
+        "${ROOT}/NC_fu_c_PCR11_S68_L001_R2_001.fastq.gz"
+      ],
+      "archive": "${ROOT}/NC_fu_c_PCR11.sorted.bam"
+    }
+  ],
+  "checksums": {
+    "NC_1st_extract_PCR10_S176_L001_R1_001.fastq.gz": "26566b1db2002cd125eca83436021027701f7da6b99f975ad74f8508632229de",
+    "NC_1st_extract_PCR10_S176_L001_R2_001.fastq.gz": "0dba431e9d9b55ec58e39e4d2e0b78a625896e30f4bbd59662df85dd1576cea8",
+    "NC_1st_extract_PCR10.sorted.bam": "30486b4e965629f68688035bb36fd61a49c7ff2fe9be4f13e516edc3d4da090e",
+    "NC_fu_a_PCR10_S184_L001_R1_001.fastq.gz": "b4c9db138baf6d1057178ec4a38d7293d31f44c3d6dfc2f2d6950a08f38622b4",
+    "NC_fu_a_PCR10_S184_L001_R2_001.fastq.gz": "a53af406c32dea46f168eb2353efa19625372358b46f14ae433699d50d30e444",
+    "NC_fu_a_PCR10.sorted.bam": "73793e228ee1d8d99336167092955054e7c7fd8eb4ad1e68888524b7ef705705",
+    "NC_fu_b_PCR10_S40_L001_R1_001.fastq.gz": "c58dd2dd14c78786587b0869e081867cf7633d1e91db2606501a68150d3e8af1",
+    "NC_fu_b_PCR10_S40_L001_R2_001.fastq.gz": "0610d297c76d5397252b499f228df4646b4b09ecb47aa303712711a3e9aa1208",
+    "NC_fu_b_PCR10.sorted.bam": "e4dcc01a09ef8e2bc0ee91b0f7cc6fcea8ef6033b00faee4d5f7dd6dce284e0a",
+    "NC_fu_c_PCR11_S68_L001_R1_001.fastq.gz": "7b354896108bcbd2105d02ea66a010ac7ee0d509ff384d3da99939efe7cbb692",
+    "NC_fu_c_PCR11_S68_L001_R2_001.fastq.gz": "8f1e5c95cf8e50aaee2617babbdeff0a8b56acb93340020ac831be0a12d85cc0",
+    "NC_fu_c_PCR11.sorted.bam": "bf9fd0c63bb883e29d9d8b3dead604a89f373df065d42ce8edcbf65c62eea656",
+    "AdapterRemoval": "a39b232cfbf6d5fadc5fa70e6dd3af1a3550baf916d90efdb1ccd2b8b2821ed7",
+    "bwa": "796610b6c0cde0939e3f9a33077cf2c4a390f190c8b35efa3caeeb9a259ca486",
+    "samtools": "a2b97112cd872c9cbaba03ba1bc412d9fbc0c02ac51159d49cd0c01e7494b84e",
+    "hs37d5.fa.gz.ann": "4c78c797c578e7c548240b5306f183c42f3565dc5f67809e35bb57dca9fa8edc",
+    "hs37d5.fa.gz.amb": "9fcf626abe7dda817d6d44b90f791fc38e32400cf0cc60dcc62acb81786d2d86"
+  },
+  "original_manifest_sha256": "b3d0b355ce4dc7ffcf7bad92bf8149639bb5c09ebfae419aef1fb21cafafc739"
+}

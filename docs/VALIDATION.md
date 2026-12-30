@@ -1,5 +1,7 @@
 # Validation
 
+For the revised analyses, see [revision/](../revision/README.md). The original workflow below is retained for comparison.
+
 Run from the repository root:
 
 ```bash
