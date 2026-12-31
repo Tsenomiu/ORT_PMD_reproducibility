@@ -1,0 +1,3 @@
+chromosome	filter	sites	IBS0	observed	percent	expected_unrelated	expected_full_siblings	observed_over_full_sibling
+1-22	all_common	5272558	17988	0.0034116268	0.34116268	0.0734089380	0.0183522345	0.18589708
+1-22	both_GP99	4207191	408	0.0000969768	0.00969768	0.0717959485	0.0179489871	0.00540291

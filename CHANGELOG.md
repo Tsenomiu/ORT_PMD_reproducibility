@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.4.0
+
+- Extend the common-SNP check to all ten non-UDG treatments in ORT15 and ORT16 (Table 1).
+  Supply the 440 chromosome-level comparisons and both paired contrasts for each individual.
+- Add the high-confidence IBS0 analysis across all 22 autosomes, with counts and
+  expectations for the full and filtered panels (Section 3.5 and the notes to Table S6).
+  Figure 6b continues to show the unfiltered common-variant comparison.
+- Align the Figure 6 legend and the extraction-blank description and labels with Table S15.
+- Verify the new aggregate tables offline without distributing individual genotypes.
+
 ## v1.3.0
 
 - Add the revised scripts, figure sources, summary tables and offline checks in `revision/`.

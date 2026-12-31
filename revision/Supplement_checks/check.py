@@ -48,9 +48,9 @@ for r in counts:
 def nrd(p,m,omit=0):
     n,d = [sum(calls[p,m,c][j] for c in chroms if c!=omit) for j in (0,1)]
     if not omit:
-        r, = [z for z in records(ROOT/'R2.1/data/common_nrd.tsv')
+        r, = [z for z in records(ROOT/'R2.1/data/all10/common_nrd.tsv')
               if (z['person'],z['state'])==(p,m)]
-        for prefix in ('submitted_', ''):
+        for prefix in ('original_', ''):
             require((n,d)==(int(r[prefix+'errors']),int(r[prefix+'denom'])),(p,m,prefix))
     return 100*n/d
 

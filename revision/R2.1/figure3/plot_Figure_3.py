@@ -91,7 +91,7 @@ def draw(out):
             fig.legend(*ax.get_legend_handles_labels(),loc='center',bbox_to_anchor=(.525,.596),ncol=4,fontsize=7.75,frameon=False,columnspacing=1.7,handletextpad=.6,handlelength=2.8)
         ax=fig.add_axes([left,.315,.403,.215])
         vals=[v for v in rates if v['individual']==s]
-        assert len(vals)==10 and sum(v['shared_check']=='yes' for v in vals)==7
+        assert len(vals)==10 and {v['key'] for v in vals if v['shared_check']=='yes'}==set(cols)
         for j,v in enumerate(vals):
             h=rate(v); key=v['key']
             ax.bar(j,h,.71,color=cols[key],edgecolor='#263746',lw=.45,hatch='////' if key.startswith('trim3p') else None)

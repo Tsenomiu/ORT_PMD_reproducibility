@@ -20,7 +20,28 @@ All files are tab-delimited. ORT15 and ORT16 are compared in four directions. fu
 - `windows.tsv` contains focal mismatch counts per native 20-Mb slice. Blank raw_p0 indicates no overlap. Retain the program's boundary convention: a boundary marker can occur in successive windows but is counted once genome-wide. Raw P0 = mismatches / jointly called SNPs. Normalized P0 = raw P0 / median. Kinship = 1 − normalized P0. Effective SNP count = overlap × median. Eligibility requires first degree (0.625 ≤ normalized P0 < 0.8125) and ≥10,000 effective SNPs. The fraction of informative windows outside [0.625, 0.90625] is compared with subtype thresholds 0.30 and 0.35. Only the all-site panel met subtype requirements.
 - Each alternative median excludes the focal row alone, or additionally excludes baseline close pairs (P0 normalized <0.90625 with ≥10,000 effective sites, or without the support filter), or the broader set (all close plus normalized P0 ≤0.953125 with ≥3,000 effective sites). The check recalculates focal results conditional on supplied medians. Rebuilding the medians requires restricted cohort inputs; no nonfocal identities, genotypes or pair tables are provided.
 
-### Optional upstream replay with external inputs
+## IBS0 across all 22 autosomes
+
+`IBS0/autosomes.tsv` contains two rows per autosome for ORT15 and ORT16. `IBS0/overall.tsv` pools counts before division. The comparison used the existing imputed genotypes from uncorrected, collapsed-only full-UDG libraries (GLIMPSE 1.1.1; 1000 Genomes Phase 3, GRCh37).
+
+- `all_common`: 17,988 opposite homozygotes (0/0 vs 1/1 in either order) among 5,272,558 complete diploid records with panel allele frequency 0.1–0.9 inclusive (0.34116%). This is the original Figure 6b comparison. Heterozygotes stay in the denominator. The historical count includes an additional record at a repeated position on chromosome 9; `sites` counts records, not distinct positions.
+- `both_GP99`: 408 of 4,207,191 records (0.00970%) after requiring a maximum genotype posterior probability of at least 0.99 in each individual. This subset is a sensitivity check, not an independent sample or a new KING estimate.
+
+`observed` = IBS0 / sites; `percent` = 100 × observed. The unrelated benchmark is the mean of 2p²(1−p)² for panel frequency p over the records in that row. The full-sibling benchmark is one quarter of this mean. The last column divides the observed rate by the full-sibling benchmark; it is not a relationship probability. The offline check verifies counts, rates, ratios and record-weighted chromosome expectations for each filter. Recalculating the benchmarks from individual allele frequencies requires external inputs.
+
+**Chromosome 1 precision note.** The filtered count is unchanged (36/324,285). The full-sibling benchmark rounds to 0.01792. The unrelated benchmark (0.0716928901) rounds to 0.07169, not the historical 0.07168. Multiplying the rounded sibling value by four gives 0.07168, but the source of the earlier difference is unconfirmed. Neither observed count depends on these benchmarks.
+
+**Optional replay from authorized genotypes.** From inside `revision/`, set `OUT` to the private directory containing the original all-autosome query. Rebuild both TSVs into a new subdirectory:
+
+```sh
+python3 -B R2.4/IBS0/rebuild.py "$OUT/common_raf01_09.tsv" "$OUT/ibs0_all22"
+```
+
+Input: headerless, tab-delimited CHROM POS RAF GT GP GT GP, chromosomes 1–22, common RAF only, complete biallelic diploid calls with three comma-separated probabilities per individual. Keep repeated positions. The script rejects incomplete panels and existing output directories. The offline check uses synthetic input, not individual genotypes.
+
+To prepare the query, use `Original_support/workflows/08_kinship/run_king_ibs0.sh` with the two original indexed full-UDG imputed VCFs and a new private output directory (`ORT_CONFIG` must specify BCFTOOLS and PYTHON). That wrapper calls `Original_support/workflows/08_kinship/summarize_king_ibs0.py` for the historical outputs. Use its **all-autosome** query above, not its chromosome 1 subset.
+
+## Optional upstream replay for TKGWV2 and READv2 with external inputs
 
 Use Linux, the matching dependencies below and a **new private scratch directory** per task. Only the aggregate checks above run without external data. Workflows are path-portable adaptations of the analysis scripts, not the original scheduler bundles. Fixed host-specific CPU pinning was removed; resource declarations remain. Nextflow DSL2, local executor (24.10.0 was used). Run a single workflow at a time. Do not overwrite earlier results.
 

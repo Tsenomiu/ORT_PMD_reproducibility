@@ -39,7 +39,7 @@ def validate():
     states = table("data/table1/Table_1_v09.tsv")
     nrds = {r["individual"]+"_"+r["key"]: r for r in states}
     need(len(nrds)==len(states)==20 and len(bins)==16, "state cardinality")
-    need(sum(r["shared_check"]=="yes" for r in states)==14, "shared subset")
+    need(all(r["shared_check"]=="yes" for r in states), "all 20 shared comparisons")
     for item in read("data/table1/end_specific.sha256").strip().splitlines():
         expected, filename = item.split()
         path = ROOT / "data/table1" / filename

@@ -1,12 +1,13 @@
 """Portable shared-key and concordance driver. Needs external phased / imputed VCFs."""
-import argparse,csv,gzip,os,subprocess as sp,tempfile
+import argparse,csv,gzip,os,runpy,subprocess as sp,tempfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CTRL=ROOT.parent/'R2.2'
 CH=range(1,23)
 DUP={8:(89329148,'G\tA'),12:(8400000,'T\tG'),14:(21649957,'C\tT'),17:(1144632,'C\tT')}
 IDS = ('ORT15', 'ORT16')
-STATES = ('raw', 'trim5', 'trim10', 'trim3p5', 'trim3p10', 'bamrefine5', 'rescale5')
+STATES = ('raw', 'trim5', 'trim10', 'trim3p5', 'trim3p10', 'bamrefine5', 'rescale5',
+          'rescale10', 'rescaled', 'bamrefine10')
 TRIMS = ('trim3p10', 'trim5')
 CONTROLS = ('bamrefine5', 'rescale5')
 LABELS = ('RR_match', 'RA_match', 'AA_match', 'RR_error', 'RA_error', 'AA_error')
@@ -58,7 +59,13 @@ def audit(panel,c):
         require(all(a.count('1')==b.count('1') for a,b in pairs) and
                 sum(a!=b for a,b in pairs)==int(x['phase_only_changes']),pos)
 
+def shared_index(i,j):
+    # Keep common0..17 as used by R2.2, append three new targets per person.
+    return 9*i+j if j<9 else 18+3*i+(j-9)
+
 def panel(inputs,exe,folder,elig):
+    stride=2+len(STATES)
+    markers={(r['person'],r['state'],int(r['chr'])):r for r in rows(ROOT/'data/all10/marker_keys.tsv')}
     src=[inputs/'panel.vcf.gz']+[inputs/f'{p}_{s}.vcf.gz' for p in IDS for s in ('fu_raw',)+STATES]
     for f in src[1:]: sample(f,f.name.split('_')[0])
     for c in CH:
@@ -72,13 +79,19 @@ def panel(inputs,exe,folder,elig):
             sp.run([exe,str(c)],cwd=d,check=True)
             stats=[list(map(int,line.split())) for line in (d/'stats.tsv').read_text().splitlines()]
             require(len(stats)==2,c)
+            datasets=[list(map(int,line.split())) for line in (d/'datasets.tsv').read_text().splitlines()]
+            require(len(datasets)==len(src),c)
             for i,p in enumerate(IDS):
                 e=elig[p,c]
                 require(stats[i]==[i,int(e['union_all']),0,0,int(e['shared_repeated_keys']),
                                    int(e['shared_unique']),int(e['eligible'])],(c,stats[i]))
-                for j in range(9*i,9*i+9):
-                    f=dest/f'common{j}.vcf.gz'
-                    out_to(f,'bgzip','-c',d/f'common{j}.vcf')
+                for j in range(stride):
+                    if j>=9:
+                        r=markers[p,STATES[j-2],c]
+                        k=i*(stride-1)+j
+                        require(datasets[k]==[k,int(r['rows']),int(r['unique']),int(r['duplicates'])],(p,c,k))
+                    f=dest/f'common{shared_index(i,j)}.vcf.gz'
+                    out_to(f,'bgzip','-c',d/f'common{stride*i+j}.vcf')
                     sp.run(['tabix','-p','vcf',f],check=True)
                     require(int(sp.check_output(['bcftools','index','-n',f]))==stats[i][5],f)
             for line in (d/'exceptions.tsv').read_text().splitlines():
@@ -132,8 +145,7 @@ def main():
         shared=out/'shared'
         shared.mkdir()
         panel(inputs,exe,shared,e)
-        chrom=rows(ROOT/'data/chromosomes.tsv')
-        full=rows(ROOT/'data/common_nrd.tsv')
+        chrom=rows(ROOT/'data/all10/chromosomes.tsv')
         states=STATES
     else:
         require(args.draw and args.shared,'supply --shared and --draw')
@@ -152,8 +164,7 @@ def main():
             full=rows(tables/'depth_nrd.tsv')
             states=('raw','trim5','rescale5','bamrefine5')
     for person in IDS:
-        offset=9*IDS.index(person)
-        def site(c,j): return shared/str(c)/f'common{offset+j}.vcf.gz'
+        def site(c,j): return shared/str(c)/f'common{shared_index(IDS.index(person),j)}.vcf.gz'
         if not native:
             stem=person+('_nu_thin5_' if thin else '_fu_matched_')+args.draw
             src=inputs/(stem+'.imputed.allchr.vcf.gz')
@@ -167,7 +178,7 @@ def main():
                 b=out/f'{person}.{c}.vcf.gz' if thin else site(c,2+STATES.index(state))
                 triples.append((c,site(c,0),a,b))
             tag=person+'_'+('thin' if thin else state)
-            if thin or args.matched_trim or (native and state in TRIMS):
+            if native or thin or args.matched_trim:
                 for t in triples:
                     ref,=[r for r in chrom if r['person']==person and int(r['chr'])==t[0] and
                           (thin or r['state']==state)]
@@ -175,5 +186,7 @@ def main():
             else:
                 ref,=[r for r in full if r['person']==person and r['state']==state]
                 concord(person,triples,out/tag,ref)
+    if native:
+        runpy.run_path(str(ROOT/'verify.py'),run_name='__main__')
     print('PASS: all six genotype cells recovered for every comparison.')
 if __name__=='__main__': main()

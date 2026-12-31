@@ -8,7 +8,14 @@ Analysis scripts, figure generators and compact derived data for:
 The study compares trimming, base-quality rescaling and SNP masking in matched
 libraries from ORT15 and ORT16.
 
-## Revised analyses (v1.3.0)
+## Revised analyses (v1.4.0)
+
+[Zenodo archive](https://doi.org/10.5281/zenodo.25826524) · [GitHub release](https://github.com/Tsenomiu/ORT_PMD_reproducibility/releases/tag/v1.4.0)
+
+The [shared-SNP analysis](revision/R2.1/data/all10/) now covers all ten non-UDG
+treatments for each individual. The [IBS0 sensitivity analysis](revision/R2.4/IBS0/)
+covers all 22 autosomes and requires a maximum genotype posterior probability
+of at least 0.99 in both individuals.
 
 Start with [revision/](revision/README.md) for the updated manuscript.
 From the repository root, verify the supplied results offline with Python 3.11+

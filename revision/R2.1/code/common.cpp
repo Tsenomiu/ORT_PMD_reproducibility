@@ -1,4 +1,4 @@
-// Coordinate merge for ORT v1.2. Input 0 is the panel, then two blocks of 8.
+// Coordinate merge for ORT. Input 0 is the panel, then a comparator and ten targets per person.
 #include <algorithm>
 #include <array>
 #include <cmath>
@@ -11,7 +11,7 @@
 #include <vector>
 using namespace std;
 void check(bool ok,const string& msg){ if(!ok) throw runtime_error(msg); }
-const int N=17;
+constexpr int width=11, stride=width+1, N=1+2*width;
 struct Row {
     string line, key;
     int pos=0;
@@ -73,7 +73,7 @@ int main(int argc,char** argv) try{
     check(argc==2,"expected chromosome");
     int c=stoi(argv[1]);
     array<Source,N> src;
-    array<ofstream,18> dest;
+    array<ofstream,N+1> dest;
     ofstream audit("exceptions.tsv"),stats("stats.tsv"),dataset("datasets.tsv");
     audit.exceptions(ios::failbit|ios::badbit);
     stats.exceptions(ios::failbit|ios::badbit);
@@ -88,10 +88,10 @@ int main(int argc,char** argv) try{
         check(f.header.find("#CHROM\tPOS\tID\tREF\tALT")!=string::npos,"missing header");
         f.advance(c,j==0);
     }
-    for(int j=0;j<18;++j){
+    for(int j=0;j<N+1;++j){
         dest[j].exceptions(ios::failbit|ios::badbit);
         dest[j].open("common"+to_string(j)+".vcf");
-        int source=j%9==0 ? 0 : (j>9 ? j-1:j);
+        int source=j%stride==0 ? 0 : (j>stride ? j-1:j);
         dest[j]<<src[source].header;
     }
     long shared[2]={},eligible[2]={},absent[2]={},conflicts[2]={},dups[2]={};
@@ -130,14 +130,14 @@ int main(int argc,char** argv) try{
             }
             for(int i=0;i<2;++i){
                 bool missing=!z.n[0], conflict=z.conflict[0], dup=z.n[0]>1;
-                for(int j=i*8+1;j<=i*8+8;++j){
+                for(int j=i*width+1;j<=i*width+width;++j){
                     missing|=!z.n[j]; conflict|=z.conflict[j];dup|=z.n[j]>1;
                 }
                 if(missing){++absent[i];continue;}
                 if(conflict){++conflicts[i];continue;}
                 ++shared[i]; if(z.eligible)++eligible[i]; if(dup)++dups[i];
-                dest[i*9]<<z.line[0]<<'\n';
-                for(int j=1;j<=8;++j) dest[i*9+j]<<z.line[i*8+j]<<'\n';
+                dest[i*stride]<<z.line[0]<<'\n';
+                for(int j=1;j<=width;++j) dest[i*stride+j]<<z.line[i*width+j]<<'\n';
             }
         }
     }

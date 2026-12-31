@@ -4,7 +4,7 @@ These are not needed to reproduce the manuscript numbers from the included table
 
 ## R2.1: prepare non-UDG target VCFs
 
-The GLIMPSE v1 shell wrapper returns one indexed GT/GP VCF per dataset. For the seven native non-UDG targets per person in R2.1, reconstruct DS from GP using the included original dosage converter before the shared-key run. Do not use this step for the full-UDG comparator or the R2.2 thinning inputs; thin_keys.cpp adds DS internally. Use the original GT/GP VCFs for ancIBD.
+The GLIMPSE v1 shell wrapper returns one indexed GT/GP VCF per dataset. For the ten original-depth non-UDG targets per person in R2.1, reconstruct DS from GP using the included original dosage converter before the shared-key run. Do not use this step for the full-UDG comparator or the R2.2 thinning inputs; thin_keys.cpp adds DS internally. Use the original GT/GP VCFs for ancIBD.
 
 ```bash
 python3 -B External_inputs/test_add_ds_from_gp.py

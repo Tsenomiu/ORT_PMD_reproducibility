@@ -115,7 +115,88 @@ def focal():
             check(first and subtype==("Parent-offspring" if panel=="allsites" else "N/A"),"subtype")
     print("PASS: 22 autosomes in both panels; READv2 focal statistics under 10 supplied medians")
 
+def ibs0():
+    """Check nested IBS0 panels, retaining the original Figure 6b denominator."""
+    targets = {"all_common": (5272558, 17988), "both_GP99": (4207191, 408)}
+    benchmarks = {"all_common": 0.0183522345, "both_GP99": 0.0179489871}
+    chroms = [str(c) for c in range(1, 23)]
+    def panel(name, chromosomes):
+        rows = read(HERE/"IBS0"/name)
+        keyed = {(r["chromosome"], r["filter"]): r for r in rows}
+        check(len(rows) == len(keyed) and set(keyed) == set(itertools.product(chromosomes, targets)),
+              (name, "duplicate, missing or unexpected rows"))
+        for key, r in keyed.items():
+            n, k = int(r["sites"]), int(r["IBS0"])
+            check(n > 0 and 0 <= k <= n, (key, "IBS0 counts"))
+            u = float(r["expected_unrelated"])
+            check(0.0162 <= u <= 0.125, (key, "unrelated expectation outside RAF bounds"))
+            # Expectations and rates use 10 decimals; percentages and ratios use 8.
+            compare(k/n, r["observed"], (key, "observed"), 5.01e-11)
+            compare(100*k/n, r["percent"], (key, "percent"), 5.01e-9)
+            compare(u/4, r["expected_full_siblings"], (key, "siblings"), 6.26e-11)
+            compare((k/n)/(u/4), r["observed_over_full_sibling"], (key, "ratio"), 6e-9)
+        for chrom in chromosomes:
+            base, high = [keyed[chrom, filt] for filt in targets]
+            check(int(high["IBS0"]) <= int(base["IBS0"]) and int(high["sites"]) < int(base["sites"])
+                  and float(high["observed"]) < float(base["observed"]), (chrom, "GP99 subset"))
+        return keyed
+
+    by_chr = panel("autosomes.tsv", chroms)
+    pooled = panel("overall.tsv", ["1-22"])
+    for filt, target in targets.items():
+        rows = [by_chr[c, filt] for c in chroms]
+        row = pooled["1-22", filt]
+        counts = tuple(sum(int(r[k]) for r in rows) for k in ("sites", "IBS0"))
+        check(counts == target == (int(row["sites"]), int(row["IBS0"])), (filt, "pooled counts"))
+        compare(row["expected_full_siblings"], benchmarks[filt], (filt, "pooled sibling benchmark"), 5.01e-11)
+        for col in ("expected_unrelated", "expected_full_siblings"):
+            weighted = math.fsum(int(r["sites"])*float(r[col]) for r in rows)/counts[0]
+            compare(weighted, row[col], (filt, col), 1.01e-10)
+    first = by_chr["1", "both_GP99"]
+    check((int(first["sites"]), int(first["IBS0"])) == (324285, 36), "chromosome 1 GP99 counts")
+    compare(first["expected_unrelated"], 0.0716928901, "chromosome 1 GP99 expectation")
+    fig, = read(HERE/"Figure_6/king_ibs0.tsv")
+    base = pooled["1-22", "all_common"]
+    for col in ("sites", "IBS0"):
+        check(fig[col] == base[col], ("Figure 6b", col))
+    for stat, col in (("expected_unrelated", "unrelated_expected"),
+                      ("expected_full_siblings", "full_sibling_expected")):
+        compare(round(float(base[stat]), 5), fig[col], ("Figure 6b", col))
+    print("PASS: IBS0, 22 autosomes; pooled counts, rates, weighted expectations and Figure 6b baseline")
+
+def test_ibs0(out):
+    sys.path.insert(0, str(HERE/"IBS0"))
+    import rebuild
+    calls = ["0|0\t0.99,0.01,0\t1/1\t0,0,1", "0/1\t0,1,0\t0/0\t1,0,0",
+             "1/1\t0,0,1\t0/0\t0.989,0.011,0"]
+    lines = [f"{c}\t1\t0.5\t{pair}\n" for c in range(1, 23) for pair in calls]
+    source, dest = out/"synthetic.tsv", out/"tables"
+    source.write_text("".join(lines), encoding="utf-8")
+    rebuild.rebuild(source, dest)
+    rows = read(dest/"autosomes.tsv")
+    check(len(rows) == 44 and rows[0]["filter"] == "all_common", "synthetic autosomes")
+    baseline, high = read(dest/"overall.tsv")
+    for row, n, k in ((baseline, 66, 44), (high, 44, 22)):
+        check((int(row["sites"]), int(row["IBS0"])) == (n, k), "synthetic counts")
+        compare(row["observed"], k/n, "synthetic observed")
+        compare(row["expected_full_siblings"], 0.03125, "synthetic expectation")
+    try:
+        rebuild.rebuild(source, dest)
+    except FileExistsError:
+        pass
+    else:
+        raise ValueError("accepted existing output directory")
+    for bad in ("", "bad", lines[0].replace("0|0", "./."), lines[0].replace("0,0,1", "0,nan,1")):
+        try:
+            rebuild.aggregate(lines[:-3] if not bad else [bad] + lines)
+        except ValueError:
+            continue
+        raise ValueError("accepted invalid synthetic input")
+    print("PASS: synthetic IBS0 rebuild, input checks and overwrite guard")
+
 if __name__=="__main__":
     with tempfile.TemporaryDirectory() as d:
         tkg(Path(d))
+        test_ibs0(Path(d))
     focal()
+    ibs0()
